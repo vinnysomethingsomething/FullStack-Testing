@@ -19,7 +19,7 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Shom Vanreaksa 123**.
+Hello! I'm **Shom Vanreaksa**.
 
 I'm passionate about technology, programming, creativity, and continuous learning.
 
