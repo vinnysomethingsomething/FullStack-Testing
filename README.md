@@ -30,14 +30,6 @@ I'm passionate about technology, programming, creativity, and continuous learnin
 
 ---
 
-## 🛠️ Technologies & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,github,vscode"/>
-</p>
-
----
-
 ## 📂 Featured Projects
 
 | Project | Description | Technologies |
