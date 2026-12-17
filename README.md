@@ -30,19 +30,6 @@ I'm passionate about technology, programming, creativity, and continuous learnin
 
 ---
 
-## 🌐 My Portfolio
-
-Welcome to my personal portfolio website!
-
-This project showcases my introduction, skills, projects, and contact information.
-
-**Built with:**
-- HTML5
-- CSS3
-- JavaScript
-
----
-
 ## 🛠️ Technologies & Tools
 
 <p align="left">
